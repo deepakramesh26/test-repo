@@ -1,3 +1,4 @@
 from datetime import date
 
-print(f"Hello, Deepak! {date.today()}")
+today = date.today()
+print(f"Hello, Deepak! {today.strftime('%B')} {today.day}, {today.year}")
